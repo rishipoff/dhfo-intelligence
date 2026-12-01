@@ -1,6 +1,6 @@
 {
   "snapshot_as_of": "14-Jul-2026",
-  "refreshed_at": "01-Dec-2026 11:34 IST",
+  "refreshed_at": "01-Dec-2026 11:44 IST",
   "currency": "INR",
   "feed": "chain",
   "gsec_benchmark": {
@@ -56,12 +56,12 @@
       "annualization_factor": 1.0,
       "tax_status": "n/a — component splits not tracked",
       "quarters_tracked": false,
-      "price": 153.47000122070312,
+      "price": 153.13999938964844,
       "price_source": "yahoo",
       "price_as_of": "01-Dec-2026",
       "price_reference": 148.06,
       "price_sanity_rejected": false,
-      "pre_tax_yield": 0.08972437538589415,
+      "pre_tax_yield": 0.08991772270394033,
       "post_tax_yield": null,
       "median_3yr_yield": 0.0783,
       "median_5yr_yield": 0.047,
@@ -218,13 +218,13 @@
       "annualization_factor": 2.0,
       "tax_status": "⚠ not stated — treated TAXABLE (conservative)",
       "quarters_tracked": true,
-      "price": 103.33999633789062,
+      "price": 102.94999694824219,
       "price_source": "yahoo",
       "price_as_of": "01-Dec-2026",
       "price_reference": 103.95,
       "price_sanity_rejected": false,
-      "pre_tax_yield": 0.09676795388402197,
-      "post_tax_yield": 0.0710275302894386,
+      "pre_tax_yield": 0.0971345342052557,
+      "post_tax_yield": 0.07129659968508942,
       "median_3yr_yield": 0.016,
       "median_5yr_yield": 0.0096,
       "median_reliable": false,
@@ -488,13 +488,13 @@
       "annualization_factor": 1.3333,
       "tax_status": "EXEMPT — decks label dividend \"Tax Exempt\"",
       "quarters_tracked": true,
-      "price": 111.36000061035156,
+      "price": 111.25,
       "price_source": "yahoo",
       "price_as_of": "01-Dec-2026",
       "price_reference": 115.89,
       "price_sanity_rejected": false,
-      "pre_tax_yield": 0.056752873252162314,
-      "post_tax_yield": 0.055062499698208665,
+      "pre_tax_yield": 0.05680898876404494,
+      "post_tax_yield": 0.055116943820224716,
       "median_3yr_yield": 0.0409,
       "median_5yr_yield": 0.0409,
       "median_reliable": false,
@@ -503,5 +503,5 @@
       "flags": "Listed 18-Aug-25; FY26 = 3 quarters, annualised ~6.32"
     }
   ],
-  "generated_at": "01-Dec-2026 11:34 IST"
+  "generated_at": "01-Dec-2026 11:44 IST"
 }
