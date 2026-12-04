@@ -1,6 +1,6 @@
 {
   "snapshot_as_of": "14-Jul-2026",
-  "refreshed_at": "04-Dec-2026 11:04 IST",
+  "refreshed_at": "04-Dec-2026 11:14 IST",
   "currency": "INR",
   "feed": "chain",
   "gsec_benchmark": {
@@ -137,13 +137,13 @@
       "annualization_factor": 1.0,
       "tax_status": "TAXABLE — all SPVs opted 115BAA (dividend nil/tiny FY26)",
       "quarters_tracked": true,
-      "price": 130.36000061035156,
+      "price": 130.3000030517578,
       "price_source": "yahoo",
       "price_as_of": "04-Dec-2026",
       "price_reference": 129.8,
       "price_sanity_rejected": false,
-      "pre_tax_yield": 0.10355937355624711,
-      "post_tax_yield": 0.08001816470666452,
+      "pre_tax_yield": 0.10360705820273484,
+      "post_tax_yield": 0.08005500963692631,
       "median_3yr_yield": null,
       "median_5yr_yield": null,
       "median_reliable": false,
@@ -299,13 +299,13 @@
       "annualization_factor": 1.0,
       "tax_status": "MOSTLY TAXABLE — 10/12 SPVs opted 115BAA",
       "quarters_tracked": true,
-      "price": 80.56999969482422,
+      "price": 80.55000305175781,
       "price_source": "yahoo",
       "price_as_of": "04-Dec-2026",
       "price_reference": 73.79,
       "price_sanity_rejected": false,
-      "pre_tax_yield": 0.14397418448476398,
-      "post_tax_yield": 0.11180608209160367,
+      "pre_tax_yield": 0.14400992626339643,
+      "post_tax_yield": 0.11183383809696101,
       "median_3yr_yield": 0.1572,
       "median_5yr_yield": 0.1572,
       "median_reliable": false,
@@ -503,5 +503,5 @@
       "flags": "Listed 18-Aug-25; FY26 = 3 quarters, annualised ~6.32"
     }
   ],
-  "generated_at": "04-Dec-2026 11:04 IST"
+  "generated_at": "04-Dec-2026 11:14 IST"
 }
