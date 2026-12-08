@@ -1,6 +1,6 @@
 {
   "snapshot_as_of": "14-Jul-2026",
-  "refreshed_at": "08-Dec-2026 13:50 IST",
+  "refreshed_at": "08-Dec-2026 14:00 IST",
   "currency": "INR",
   "feed": "chain",
   "gsec_benchmark": {
@@ -299,13 +299,13 @@
       "annualization_factor": 1.0,
       "tax_status": "MOSTLY TAXABLE — 10/12 SPVs opted 115BAA",
       "quarters_tracked": true,
-      "price": 79.81999969482422,
+      "price": 79.69999694824219,
       "price_source": "yahoo",
       "price_as_of": "08-Dec-2026",
       "price_reference": 73.79,
       "price_sanity_rejected": false,
-      "pre_tax_yield": 0.1453269862734938,
-      "post_tax_yield": 0.11285662784316097,
+      "pre_tax_yield": 0.14554580231079722,
+      "post_tax_yield": 0.11302655388870349,
       "median_3yr_yield": 0.1572,
       "median_5yr_yield": 0.1572,
       "median_reliable": false,
@@ -503,5 +503,5 @@
       "flags": "Listed 18-Aug-25; FY26 = 3 quarters, annualised ~6.32"
     }
   ],
-  "generated_at": "08-Dec-2026 13:50 IST"
+  "generated_at": "08-Dec-2026 14:00 IST"
 }
