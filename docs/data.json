@@ -1,6 +1,6 @@
 {
   "snapshot_as_of": "14-Jul-2026",
-  "refreshed_at": "21-Dec-2026 13:05 IST",
+  "refreshed_at": "21-Dec-2026 13:25 IST",
   "currency": "INR",
   "feed": "chain",
   "gsec_benchmark": {
@@ -218,13 +218,13 @@
       "annualization_factor": 2.0,
       "tax_status": "⚠ not stated — treated TAXABLE (conservative)",
       "quarters_tracked": true,
-      "price": 105.5,
+      "price": 104.9800033569336,
       "price_source": "yahoo",
       "price_as_of": "21-Dec-2026",
       "price_reference": 103.95,
       "price_sanity_rejected": false,
-      "pre_tax_yield": 0.0947867298578199,
-      "post_tax_yield": 0.06957331488151659,
+      "pre_tax_yield": 0.09525623623767518,
+      "post_tax_yield": 0.06991793184692462,
       "median_3yr_yield": 0.016,
       "median_5yr_yield": 0.0096,
       "median_reliable": false,
@@ -503,5 +503,5 @@
       "flags": "Listed 18-Aug-25; FY26 = 3 quarters, annualised ~6.32"
     }
   ],
-  "generated_at": "21-Dec-2026 13:05 IST"
+  "generated_at": "21-Dec-2026 13:25 IST"
 }
